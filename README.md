@@ -22,6 +22,12 @@ Melalui repository ini saya mendokumentasikan proses pembelajaran, eksplorasi da
 | 5 | Visualisasi Data | [Notebook](Pertemuan5_NadirAbika_240401010132.ipynb) |
 | 6 | Persiapan Data | [Notebook](Pertemuan6_NadirAbika_240401010132.ipynb) |
 | 7 | Pengantar Machine Learning: Regresi Dasar | [Notebook](Pertemuan7_NadirAbika_240401010132.ipynb) |
+| 9 | Algoritma Klasifikasi (Bagian 1) | [Notebook](Pertemuan9_NadirAbika_240401010132.ipynb) |
+| 10 | Algoritma Klasifikasi (Bagian 2) | [Notebook](Pertemuan10_NadirAbika_240401010132.ipynb) |
+| 11 | Unsupervised Learning: Clustering | [Notebook](Pertemuan11_NadirAbika_240401010132.ipynb) |
+| 12 | Asosiasi Data & Sistem Rekomendasi Dasarr | [Notebook](Pertemuan12_NadirAbika_240401010132.ipynb) |
+| 13 | Deep Learning dan NLP Dasar | [Notebook](Pertemuan13_NadirAbika_240401010132.ipynb) |
+
 
 ## Tools dan Library yang Digunakan
 
